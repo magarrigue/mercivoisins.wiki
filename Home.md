@@ -7,5 +7,5 @@
 
 ## Instructions initiateur : 
 * Trouver un lieu de dépôt
-* Y déposer tes premières choses
+* Y déposer tes premiers objets
 * Y afficher les instructions suivantes : [la notice](notice)
