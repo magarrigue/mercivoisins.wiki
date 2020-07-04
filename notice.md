@@ -1,8 +1,7 @@
 # Notice [mercivoisins.org](https://mercivoisins.org)
 * Jeter, c’est un cadeau, et un circuit court.
-* Cet objet n’aura pas besoin d’être transporté.
-* Cet objet est recyclé.
-* Cet objet fait plaisir à vos voisins
+* Cet objet n’aura pas besoin d’être transporté ; il est recyclé,
+* Il fait plaisir à vos voisins 
 
 ## Les règles :
 * Tous les habitants peuvent déposer des objets ici
