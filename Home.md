@@ -9,4 +9,4 @@
 ## Instructions initiateur : 
 * Trouver un lieu de dépôt
 * Y déposer tes premières choses
-* Y afficher les instructions suivantes : [la notice](http://notice)
+* Y afficher les instructions suivantes : [[la notice](notice)]
